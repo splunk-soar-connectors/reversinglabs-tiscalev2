@@ -1,4 +1,4 @@
-{% extends 'widgets/widget_template.html' %}
+{% extends "widgets/widget_template.html" %}
 {% load custom_template %}
 {% block custom_title_prop %}
   {% if title_logo %}
@@ -89,7 +89,7 @@ and limitations under the License. -->
           <tr>
             <td>Classification</td>
             <td>
-              <font color={{ classification_color }}>{{ classification }}</font>
+              <span {% if classification_color %}style="color: {{ classification_color }}"{% endif %}>{{ classification }}</span>
             </td>
           </tr>
           <tr>
