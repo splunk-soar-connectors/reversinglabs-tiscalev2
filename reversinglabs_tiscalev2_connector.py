@@ -100,7 +100,11 @@ class ReversinglabsTitaniumScaleConnector(BaseConnector):
         self.retries = config.get("retries", 10)
 
         self.tiscale = TitaniumScale(
-            host=self.tiscale_url, token=self.tiscale_token, wait_time_seconds=self.wait_time, retries=self.retries, user_agent=self.USER_AGENT
+            host=self.tiscale_url,
+            token=self.tiscale_token,
+            wait_time_seconds=self.wait_time,
+            retries=self.retries,
+            user_agent=self.USER_AGENT,
         )
 
         return phantom.APP_SUCCESS
@@ -138,7 +142,9 @@ class ReversinglabsTitaniumScaleConnector(BaseConnector):
         if not file:
             raise Exception(f"Unable to get Vault item details. Error details: {msg}")
 
-        response = self.tiscale.upload_sample_and_get_results(file_path=file["path"], full_report=param.get("full_report", False))
+        response = self.tiscale.upload_sample_and_get_results(
+            file_path=file["path"], full_report=param.get("full_report", False)
+        )
 
         self.debug_print("Executed", self.get_action_identifier())
 
@@ -206,7 +212,9 @@ class ReversinglabsTitaniumScaleConnector(BaseConnector):
             or "\\" in decoded_identifier
             or decoded_identifier in {".", ".."}
         ):
-            raise ValueError("task_url must identify a task on the configured TitaniumScale appliance")
+            raise ValueError(
+                "task_url must identify a task on the configured TitaniumScale appliance"
+            )
 
         return task_url
 
@@ -214,7 +222,9 @@ class ReversinglabsTitaniumScaleConnector(BaseConnector):
         self.debug_print("Action handler", self.get_action_identifier())
 
         task_url = self._validate_task_url(param.get("task_url"), self.tiscale_url)
-        response = self.tiscale.get_results(task_url=task_url, full_report=param.get("full_report", False))
+        response = self.tiscale.get_results(
+            task_url=task_url, full_report=param.get("full_report", False)
+        )
 
         self.debug_print("Executed", self.get_action_identifier())
 
