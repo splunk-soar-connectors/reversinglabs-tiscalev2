@@ -65,9 +65,7 @@ def color_code_classification(classification):
         color = "red"
     elif classification == "SUSPICIOUS":
         color = "orange"
-    elif classification == "KNOWN":
-        color = "green"
-    elif classification == "GOODWARE":
+    elif classification == "KNOWN" or classification == "GOODWARE":
         color = "green"
 
     return color
