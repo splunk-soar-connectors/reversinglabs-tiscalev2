@@ -1,7 +1,7 @@
 # ReversingLabs TitaniumScale v2
 
 Publisher: ReversingLabs <br>
-Connector Version: 1.1.2 <br>
+Connector Version: 1.2.0 <br>
 Product Vendor: ReversingLabs <br>
 Product Name: TitaniumScale <br>
 Minimum Product Version: 7.0.0
