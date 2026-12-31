@@ -4,7 +4,7 @@ Publisher: ReversingLabs <br>
 Connector Version: 1.1.2 <br>
 Product Vendor: ReversingLabs <br>
 Product Name: TitaniumScale <br>
-Minimum Product Version: 6.2.1
+Minimum Product Version: 7.0.0
 
 App integrates with ReversingLabs TitaniumScale APIs
 
