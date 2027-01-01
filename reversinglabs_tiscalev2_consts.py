@@ -1,4 +1,4 @@
-# File: reversinglabs_tiscalev2_consts.py
+# This source file is reversinglabs_tiscalev2_consts.py.
 #
 # Copyright (c) ReversingLabs, 2023-2026
 #

@@ -1,4 +1,4 @@
-# File: reversinglabs_tiscalev2_connector.py
+# This source file is reversinglabs_tiscalev2_connector.py.
 #
 # Copyright (c) ReversingLabs, 2023-2026
 #

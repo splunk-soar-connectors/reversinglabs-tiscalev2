@@ -1,4 +1,4 @@
-# File: __init__.py
+# This source file is __init__.py.
 # Copyright (c) ReversingLabs, 2023-2026
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

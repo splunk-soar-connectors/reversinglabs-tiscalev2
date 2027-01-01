@@ -1,4 +1,4 @@
-# File: reversinglabs_tiscalev2_views.py
+# This source file is reversinglabs_tiscalev2_views.py.
 #
 # Copyright (c) ReversingLabs, 2023-2026
 #
@@ -25,12 +25,6 @@ def detonate_file(provides, all_app_runs, context):
 
 def detonate_and_get_report(provides, all_app_runs, context):
     return get_report(provides, all_app_runs, context)
-    # for summary, action_results in all_app_runs:
-    #     for result in action_results:
-    #         context['data'] = result.get_data()[0].get('tc_report')
-    #         context['param'] = result.get_param()
-
-    # return 'views/reversinglabs_tiscalev2_report.html'
 
 
 def get_report(provides, all_app_runs, context):
